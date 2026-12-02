@@ -1,3 +1,4 @@
+const assert = require("node:assert/strict");
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
@@ -77,6 +78,17 @@ if (physics) {
     failed = true;
   }
 }
+
+assert.deepEqual(
+  Array.from(sandbox.namedTokens("Compare sqrt(-1) with √(−1).")),
+  ["√(−1)"],
+  "equivalent notation on one worksheet should produce one card candidate",
+);
+assert.deepEqual(
+  Array.from(sandbox.namedTokens("The preliminary draft describes a molecule.")),
+  [],
+  "short tokens such as lim and mol should not match inside ordinary words",
+);
 
 if (failed) process.exit(1);
 console.log("check-kernel ok");

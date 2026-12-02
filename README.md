@@ -7,6 +7,8 @@ Tonight’s page has undefined references.
 **One pager:** https://ethaenall.github.io/relink/one-pager/  
 **Repo:** https://github.com/ethaenall/relink
 
+**Portfolio:** [Ethan Birchenall](https://birchenall.dev/)
+
 **Who:** Lena Park, 16, 11th grade Algebra 2. Nine days of flu. First night back.  
 **Barrier:** The worksheet treats three marks taught in her absence — `(b/2)²`, `√(−1)`, `i` — as already in her hands. Existing tools restart the unit or finish the homework. Both leave her locked out of tomorrow’s class.  
 **What changed:** Relink names only those marks, teaches them in this page’s notation, makes you use each move on problem 2, then you write the next line. Relink does not write it.
@@ -73,4 +75,6 @@ See `/disclosures`.
 
 ## Why this shape
 
-The prompt asks for one named person and one narrow barrier. The demo is that page. The tool is the same linker on any page Relink can name, including the Physics resource.
+The worksheet stays in view while the student works. A local matcher looks for known notation and selects a teaching card for each match. Because the cards ship with the app, the demo works offline and a teacher can inspect the explanation for each mark. The trade-off is coverage. A new symbol needs an authored card before the local matcher can teach it.
+
+A useful next test would be to give the matcher unseen worksheets and record both the marks it misses and the ordinary words it flags. The test suite already checks that two spellings of the same expression produce one card candidate.
